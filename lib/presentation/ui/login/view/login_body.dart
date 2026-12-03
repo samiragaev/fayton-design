@@ -8,18 +8,21 @@ import 'package:fayton_design/presentation/components/app_button.dart';
 
 class LoginBody extends StatelessWidget {
   LoginBody({super.key});
-
   @override
   Widget build(BuildContext context) {
+    final isKeyboardOpen = MediaQuery.of(context).viewInsets.bottom > 0;
     return Scaffold(
       body: SafeArea(
         child: Padding(
           padding: EdgeInsetsGeometry.symmetric(horizontal: 10, vertical: 10),
           child: Column(
             children: [
-              SizedBox(height: 70),
-              Image.asset('assets/images/fayton.png', width: 175, height: 55.8),
-              SizedBox(height: 118.2),
+              SizedBox(height: isKeyboardOpen ? 10:70),
+              Image.asset('assets/images/fayton.png', 
+              height: isKeyboardOpen ? 32 : 55.8,
+              width:  isKeyboardOpen ? 100 : 175,
+              ),
+              SizedBox(height:isKeyboardOpen ? 20 : 118.2),
               Expanded(
                 child: Container(
                   width: double.infinity,
@@ -58,7 +61,7 @@ class LoginBody extends StatelessWidget {
                                 '+994',
                                 style: TextStyle(
                                   fontSize: 16,
-                                  color: Colors.black,
+                                  color: Color(0xff8C8C8C),
                                 ),
                               ),
                             ),
@@ -80,8 +83,9 @@ class LoginBody extends StatelessWidget {
                         TextFormField(
                           obscureText: true,
                           decoration: InputDecoration(
+                            fillColor: Color(0xFFF5F5F5),
                             hintText: 'Şifrə',
-                            hintStyle: TextStyle(color: Colors.grey),
+                            hintStyle: TextStyle(color:Colors.grey),
                           ),
                         ),
                         Align(
@@ -104,7 +108,7 @@ class LoginBody extends StatelessWidget {
                             ),
                           ),
                         ),
-                        SizedBox(height: 140),
+                        Spacer(),
                         AppButton(text: 'Daxil ol', onPressed: () {}),
                         Row(
                           mainAxisAlignment: MainAxisAlignment.center,

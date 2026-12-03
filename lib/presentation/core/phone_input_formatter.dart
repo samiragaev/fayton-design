@@ -6,7 +6,6 @@ class PhoneInputFormatter extends TextInputFormatter {
     TextEditingValue oldValue,
     TextEditingValue newValue,
   ) {
-    // Yalnız rəqəmləri götür, maksimum 9 rəqəm: 50 234 56 12
     var digits = newValue.text.replaceAll(RegExp(r'\D'), '');
     if (digits.length > 9) digits = digits.substring(0, 9);
 
