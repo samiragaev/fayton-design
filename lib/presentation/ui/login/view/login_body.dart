@@ -19,8 +19,8 @@ class LoginBody extends StatelessWidget {
             children: [
               SizedBox(height: isKeyboardOpen ? 10:70),
               Image.asset('assets/images/fayton.png', 
-              height: isKeyboardOpen ? 32 : 55.8,
-              width:  isKeyboardOpen ? 100 : 175,
+              height: isKeyboardOpen ? 40.5 : 57.9,
+              width:  isKeyboardOpen ? 127 : 175,
               ),
               SizedBox(height:isKeyboardOpen ? 20 : 118.2),
               Expanded(
