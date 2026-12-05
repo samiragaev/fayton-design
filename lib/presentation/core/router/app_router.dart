@@ -14,7 +14,7 @@ abstract final class AppRouter {
   static Route<dynamic> onGenerateRoute(RouteSettings settings) {
     return switch (settings.name) {
       AppRoutes.login => _page(const LoginPage(), settings),
-      AppRoutes.otpPage => _page(const OtpPage(), settings),
+      AppRoutes.otpPage => _page( OtpPage(phone: settings.arguments as String? ??'',), settings),
       _ => _page(const LoginPage(), settings),
     };
   }

@@ -3,7 +3,8 @@ import 'package:pinput/pinput.dart';
 import 'package:fayton_design/presentation/components/app_button.dart';
 
 class OtpBody extends StatelessWidget {
-  const OtpBody({super.key});
+  const OtpBody({super.key , required this.phone});
+  final String phone;
 
   @override
   Widget build(BuildContext context) {
@@ -29,6 +30,9 @@ class OtpBody extends StatelessWidget {
           Text(
             'Aşağıdakı nömrəyə OTP kod göndərilmişdir.',
             style: TextStyle(color: Colors.grey, fontSize: 14),
+          ),
+          SizedBox(height: 8),
+          Text(phone,style: TextStyle(fontSize: 18,fontWeight: FontWeight.bold),
           ),
           const SizedBox(height: 40),
           Pinput(

@@ -9,6 +9,7 @@ class PasswordBody extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    String phone = '';
     return Scaffold(
       backgroundColor: Color(0xffF2F2F2),
       appBar: AppBar(
@@ -41,6 +42,7 @@ class PasswordBody extends StatelessWidget {
                         Text("Mobil nömrə", style: TextStyle(fontSize: 16)),
                         SizedBox(height: 6),
                         TextFormField(
+                          onChanged: (value) => phone =value,
                           keyboardType: TextInputType.numberWithOptions(),
                           textInputAction: TextInputAction.next,
                           inputFormatters: [PhoneInputFormatter()],
@@ -79,7 +81,7 @@ class PasswordBody extends StatelessWidget {
                             Navigator.push(
                               context,
                               MaterialPageRoute(
-                                builder: (context) => OtpPage(),
+                                builder: (context) => OtpPage(phone: '+994 $phone'),
                               ),
                             );
                           },
