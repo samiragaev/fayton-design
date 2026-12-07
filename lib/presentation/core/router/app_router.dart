@@ -1,10 +1,12 @@
 import 'package:fayton_design/presentation/ui/OTP/view/otp_page.dart';
+import 'package:fayton_design/presentation/ui/home/view/home_page.dart';
 import 'package:fayton_design/presentation/ui/login/view/login_page.dart';
 import 'package:flutter/material.dart';
 
 abstract final class AppRoutes {
   static const String login = '/login';
   static const String otpPage = '/otpPage';
+  static const String home = '/home';
 }
 
 abstract final class AppRouter {
@@ -15,6 +17,10 @@ abstract final class AppRouter {
     return switch (settings.name) {
       AppRoutes.login => _page(const LoginPage(), settings),
       AppRoutes.otpPage => _page( OtpPage(phone: settings.arguments as String? ??'',), settings),
+      AppRoutes.home => _page(
+        HomePage(fullName: settings.arguments as String? ?? ''),
+        settings,
+      ),
       _ => _page(const LoginPage(), settings),
     };
   }

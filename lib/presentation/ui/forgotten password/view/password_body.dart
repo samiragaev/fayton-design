@@ -2,7 +2,7 @@ import 'package:fayton_design/presentation/core/phone_input_formatter.dart';
 import 'package:fayton_design/presentation/ui/OTP/view/otp_page.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
-import 'package:fayton_design/presentation/components/app_button.dart';
+import 'package:fayton_design/presentation/components/button/primary_button.dart';
 
 class PasswordBody extends StatelessWidget {
   const PasswordBody({super.key});
@@ -75,9 +75,9 @@ class PasswordBody extends StatelessWidget {
                           ),
                         ),
                         Spacer(),
-                        AppButton(
-                          text: 'Davam et',
-                          onPressed: () {
+                        PrimaryButton(
+                          title: 'Davam et',
+                          onTap: () {
                             Navigator.push(
                               context,
                               MaterialPageRoute(

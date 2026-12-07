@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:pinput/pinput.dart';
-import 'package:fayton_design/presentation/components/app_button.dart';
+import 'package:fayton_design/presentation/components/button/primary_button.dart';
 
 class OtpBody extends StatelessWidget {
   const OtpBody({super.key , required this.phone});
@@ -48,7 +48,7 @@ class OtpBody extends StatelessWidget {
             },
           ),
           Spacer(),
-          AppButton(text: 'Təsdiqlə', onPressed: (){})
+          PrimaryButton(title: 'Təsdiqlə', onTap: (){})
         ],
       ),
     );

@@ -16,7 +16,6 @@ dependencies:
   equatable: ^3.0.0
   get_it: ^9.3.0
   flutter_secure_storage: ^11.2.0
-  connectivity_plus: ^7.3.2
   provider: ^6.1.5+1
   pinput: ^6.0.2
 
